@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ==================================================
+     01. DOCUMENT HEAD AND METADATA
+     ================================================== -->
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Publications | AIM Lab</title>
+
+    <meta name="description"
+          content="Research publications in artificial intelligence, machine learning, computing education, and intelligent computing systems.">
+
+    <meta name="theme-color" content="#12363f">
+
+    <!-- Stylesheet and favicon -->
+    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+
+
+<body class="lab">
+
+    <!-- Accessibility: Skip navigation -->
+    <a class="skip" href="#main">Skip to content</a>
+
+
+    <!-- ==================================================
+         02. WEBSITE HEADER AND NAVIGATION
+         ================================================== -->
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+
+            <!-- AIM Lab branding -->
+            <a class="brand" href="index.html">
+                <span class="brand-mark">AIM</span>
+                <span>AIM Lab<small>Texas Lutheran University</small></span>
+            </a>
+
+            <!-- Mobile navigation button -->
+            <button class="menu-btn"
+                    id="menu"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav"
+                    aria-expanded="false">
+                Menu
+            </button>
+
+            <!-- Main navigation links -->
+            <nav id="nav" class="nav" aria-label="Main navigation">
+                <a href="index.html">Lab Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="people.html">People</a>
+                <a href="publications.html" aria-current="page">Publications</a>
+                <a href="contact.html">Contact</a>
+                <a href="../index.html" class="lab-link">Faculty Website</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ==================================================
+         03. MAIN PAGE CONTENT
+         ================================================== -->
+
+    <main id="main">
+
+        <!-- ==================================================
+             04. PAGE INTRODUCTION
+             ================================================== -->
+
+        <section class="page-head">
+            <div class="wrap">
+
+                <p class="eyebrow">AIM Lab</p>
+
+                <h1>Publications</h1>
+
+                <p>
+                    Explore scholarly publications arising from
+                    faculty-led research, undergraduate research
+                    collaborations, and selected earlier work
+                    that informs the lab's research directions.
+                </p>
+
+                <!-- External scholarly profiles -->
+                <div class="inline-links">
+
+                    <a href="https://scholar.google.com/citations?user=ZUEBbWkAAAAJ&amp;hl=en"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Google Scholar
+                    </a>
+
+                    <a href="https://www.alphaxiv.org/@ridwan-noel"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        alphaXiv
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================================================
+             05. PUBLICATION SEARCH AND FILTERS
+             ================================================== -->
+
+        <div class="wrap content-area">
+
+            <!-- Search and filtering toolbar -->
+            <div class="toolbar">
+
+                <!-- Publication search -->
+                <div class="field">
+
+                    <label for="pub-search">
+                        Search publications
+                    </label>
+
+                    <input id="pub-search"
+                           type="search"
+                           placeholder="Title, author, venue, or keyword...">
+
+                </div>
+
+                <!-- Publication year filter -->
+                <div class="select-field">
+
+                    <label for="pub-year">
+                        Year
+                    </label>
+
+                    <select id="pub-year">
+                        <option value="">All years</option>
+                    </select>
+
+                </div>
+
+                <!-- Research area filter -->
+                <div class="select-field">
+
+                    <label for="pub-area">
+                        Research area
+                    </label>
+
+                    <select id="pub-area">
+                        <option value="">All areas</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 06. DYNAMIC PUBLICATION LIST
+                 ================================================== -->
+
+            <!-- Live count of matching publications -->
+            <p id="pub-count"
+               class="count"
+               aria-live="polite"></p>
+
+            <!--
+                Publications are generated dynamically by site.js
+                using the publications array in assets/data.js.
+
+                The personal academic website and AIM Lab share
+                the same centralized publication data.
+
+                To add, remove, reorder, or update publications,
+                modify the publications array in assets/data.js.
+
+                Search functionality, year filters, and research
+                area filters are managed by site.js.
+
+                Do not rename the publication-related IDs because
+                they are used by the shared JavaScript functionality.
+            -->
+
+            <div id="publications-list"></div>
+
+            <!-- Fallback when JavaScript is disabled -->
+            <noscript>
+                <p>Enable JavaScript to browse publications.</p>
+            </noscript>
+
+        </div>
+
+
+        <!-- ==================================================
+             07. RELATED RESEARCH
+             ================================================== -->
+
+        <section class="section tinted">
+            <div class="wrap">
+
+                <div class="section-heading">
+                    <div>
+
+                        <h2>Explore Our Research</h2>
+
+                        <p>
+                            Learn more about the research projects,
+                            methodologies, and undergraduate collaborations
+                            associated with our scholarly work.
+                        </p>
+
+                    </div>
+                </div>
+
+                <div class="button-row">
+
+                    <a class="btn" href="projects.html">
+                        Research projects
+                    </a>
+
+                    <a class="btn secondary" href="people.html">
+                        Research contributors
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================
+         08. WEBSITE FOOTER
+         ================================================== -->
+
+    <footer class="footer">
+        <div class="wrap">
+
+            <div class="footer-grid">
+
+                <!-- Column 1: Lab identity -->
+                <div>
+
+                    <strong>AIM Lab</strong>
+
+                    <p>
+                        Artificial Intelligence &amp; Machine Learning Lab<br>
+                        Department of Computer Science<br>
+                        Texas Lutheran University
+                    </p>
+
+                </div>
+
+                <!-- Column 2: AIM Lab navigation -->
+                <div>
+
+                    <strong>Explore</strong>
+
+                    <div class="links">
+                        <a href="index.html">Lab Home</a>
+                        <a href="projects.html">Research projects</a>
+                        <a href="people.html">People</a>
+                        <a href="publications.html">Publications</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+
+                </div>
+
+                <!-- Column 3: Contact and scholarly profiles -->
+                <div>
+
+                    <strong>Connect</strong>
+
+                    <div class="links">
+
+                        <a href="mailto:rnoel@tlu.edu">
+                            rnoel@tlu.edu
+                        </a>
+
+                        <a href="https://scholar.google.com/citations?user=ZUEBbWkAAAAJ&amp;hl=en"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Google Scholar
+                        </a>
+
+                        <a href="https://www.tlu.edu/people/ridwan-noel/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            TLU faculty profile
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ridwanrashidnoel"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright notice -->
+            <div class="copyright">
+                © 2026 Ridwan Rashid Noel. Personal academic website.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ==================================================
+         09. JAVASCRIPT FILES
+         ================================================== -->
+
+    <!-- Shared publication, project, and course data -->
+    <script src="../assets/data.js"></script>
+
+    <!-- Dynamic publication rendering and filtering -->
+    <script src="../assets/site.js"></script>
+
+</body>
+
+</html>

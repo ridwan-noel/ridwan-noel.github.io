@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ==================================================
+     01. DOCUMENT HEAD AND METADATA
+     ================================================== -->
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Research project | AIM Lab</title>
+
+    <meta name="description"
+          content="Selected research project details.">
+
+    <meta name="theme-color" content="#12363f">
+
+    <!-- Stylesheet and favicon -->
+    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+
+
+<body class="lab">
+
+    <!-- Accessibility: Skip navigation -->
+    <a class="skip" href="#main">Skip to content</a>
+
+
+    <!-- ==================================================
+         02. WEBSITE HEADER AND NAVIGATION
+         ================================================== -->
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+
+            <!-- AIM Lab branding -->
+            <a class="brand" href="index.html">
+                <span class="brand-mark">AIM</span>
+                <span>AIM Lab<small>Texas Lutheran University</small></span>
+            </a>
+
+            <!-- Mobile navigation button -->
+            <button class="menu-btn"
+                    id="menu"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav"
+                    aria-expanded="false">
+                Menu
+            </button>
+
+            <!-- Main navigation links -->
+            <nav id="nav" class="nav" aria-label="Main navigation">
+                <a href="index.html">Lab Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="people.html">People</a>
+                <a href="publications.html">Publications</a>
+                <a href="contact.html">Contact</a>
+                <a href="../index.html" class="lab-link">Faculty Website</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ==================================================
+         03. MAIN PAGE CONTENT
+         ================================================== -->
+
+    <main id="main">
+        <div class="wrap content-area">
+
+            <!-- ==================================================
+                 04. DYNAMIC PROJECT DETAIL TEMPLATE
+                 ================================================== -->
+
+            <!--
+                This page serves as a reusable template for displaying
+                individual research projects.
+
+                The project ID is passed through the URL, for example:
+
+                    project.html?id=rag-education
+                    project.html?id=eeg-text
+                    project.html?id=prompt-engineering
+
+                The site.js script reads the project ID, retrieves the
+                corresponding project from the projects array in data.js,
+                and dynamically generates the project content.
+
+                Generated content may include:
+
+                    - Project title
+                    - Research area and project category
+                    - Project summary
+                    - Detailed project overview
+                    - Research focus
+                    - Contributors
+                    - Related publications
+                    - Project navigation links
+
+                To update individual project information, modify data.js.
+
+                To change the generated project layout, modify site.js.
+
+                To change the visual appearance, modify style.css.
+
+                Do not remove or rename the project-detail ID, as it
+                is used by site.js to locate the rendering container.
+            -->
+
+            <article class="detail" id="project-detail">
+
+                <!-- Fallback when JavaScript is disabled -->
+                <noscript>
+                    <p>Enable JavaScript to view project details.</p>
+                </noscript>
+
+            </article>
+
+        </div>
+    </main>
+
+
+    <!-- ==================================================
+         05. WEBSITE FOOTER
+         ================================================== -->
+
+    <footer class="footer">
+        <div class="wrap">
+
+            <div class="footer-grid">
+
+                <!-- Column 1: Lab identity -->
+                <div>
+
+                    <strong>AIM Lab</strong>
+
+                    <p>
+                        Artificial Intelligence &amp; Machine Learning Lab<br>
+                        Department of Computer Science<br>
+                        Texas Lutheran University
+                    </p>
+
+                </div>
+
+                <!-- Column 2: Website navigation -->
+                <div>
+
+                    <strong>Explore</strong>
+
+                    <div class="links">
+                        <a href="../research.html">Research</a>
+                        <a href="../publications.html">Publications</a>
+                        <a href="../aimlab/index.html">AIM Lab</a>
+                        <a href="../cv.html">Curriculum vitae</a>
+                    </div>
+
+                </div>
+
+                <!-- Column 3: Contact and scholarly profiles -->
+                <div>
+
+                    <strong>Connect</strong>
+
+                    <div class="links">
+
+                        <a href="mailto:rnoel@tlu.edu">
+                            rnoel@tlu.edu
+                        </a>
+
+                        <a href="https://scholar.google.com/citations?user=ZUEBbWkAAAAJ&amp;hl=en"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Google Scholar
+                        </a>
+
+                        <a href="https://www.tlu.edu/people/ridwan-noel/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            TLU faculty profile
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ridwanrashidnoel"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright notice -->
+            <div class="copyright">
+                © 2026 Ridwan Rashid Noel. Personal academic website.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ==================================================
+         06. JAVASCRIPT FILES
+         ================================================== -->
+
+    <!-- Central website data: publications, projects, and courses -->
+    <script src="../assets/data.js"></script>
+
+    <!-- Dynamic project rendering and navigation functionality -->
+    <script src="../assets/site.js"></script>
+
+</body>
+
+</html>

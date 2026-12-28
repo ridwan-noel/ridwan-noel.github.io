@@ -1,0 +1,271 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Page metadata and browser settings -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Publications | Ridwan Rashid Noel</title>
+
+    <meta name="description" content="Selected scholarly publications and conference work.">
+    <meta name="theme-color" content="#142a44">
+
+    <!-- Stylesheet and website favicon -->
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+
+<body class="personal">
+
+    <!-- Accessibility: Skip directly to the main content -->
+    <a class="skip" href="#main">Skip to content</a>
+
+
+    <!-- ==================================================
+         1. HEADER AND NAVIGATION
+         ================================================== -->
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+
+            <!-- Website branding placeholder -->
+			<a class="brand"
+			   href="index.html"
+			   aria-hidden="true"
+			   tabindex="-1"></a>
+
+                <!-- <span class="brand-mark">RN</span><span>Ridwan Noel<small>Computer Science · TLU</small></span> -->
+
+            </a>
+
+            <!-- Mobile navigation toggle -->
+            <button class="menu-btn"
+                    id="menu"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav"
+                    aria-expanded="false">
+                Menu
+            </button>
+
+            <!-- Main navigation menu -->
+            <nav id="nav" class="nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+				<a href="teaching.html">Teaching</a>
+                <a href="research.html">Research</a>
+                <a href="publications.html" aria-current=page>Publications</a>
+                <a href="service.html">Service</a>
+                <a href="cv.html">CV</a>
+				<a href="contact.html">Contact</a>
+                <a href="aimlab/index.html" class=lab-link>AIM Lab</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ==================================================
+         MAIN PAGE CONTENT
+         ================================================== -->
+
+    <main id="main">
+
+
+        <!-- ==================================================
+             2. PAGE HEADING AND INTRODUCTION
+             ================================================== -->
+
+        <section class="page-head">
+            <div class="wrap">
+
+                <!-- Page title -->
+                <h1>Publications</h1>
+
+                <!-- Brief description of the publications page -->
+                <p>Selected scholarly publications and conference contributions. </p>
+
+            </div>
+        </section>
+
+
+        <!-- ==================================================
+             PUBLICATIONS CONTENT AREA
+             ================================================== -->
+
+        <div class="wrap content-area">
+
+
+            <!-- ==================================================
+                 3. EXTERNAL RESEARCH PROFILES
+                 ================================================== -->
+
+            <div class="button-row" style="margin:0 0 25px">
+
+                <!-- Google Scholar profile -->
+                <a href="https://scholar.google.com/citations?user=ZUEBbWkAAAAJ&amp;hl=en"
+                   target="_blank"
+                   rel="noopener noreferrer">Google Scholar</a>
+
+                <!-- alphaXiv profile -->
+                <a href="https://www.alphaxiv.org/@ridwan-noel"
+                   target="_blank"
+                   rel="noopener noreferrer">alphaXiv</a>
+
+            </div>
+
+
+            <!-- ==================================================
+                 4. PUBLICATION SEARCH AND FILTERS
+                 ================================================== -->
+
+            <div class="toolbar">
+
+                <!-- Search by publication title, author, or venue -->
+                <div class="field">
+                    <label for="pub-search">Search publications</label>
+
+                    <input type="search"
+                           id="pub-search"
+                           placeholder="Title, author, venue…">
+                </div>
+
+                <!-- Filter publications by publication year -->
+                <div class="select-field">
+                    <label for="pub-year">Year</label>
+
+                    <select id="pub-year">
+                        <option value="">All years</option>
+                    </select>
+                </div>
+
+                <!-- Filter publications by research area -->
+                <div class="select-field">
+                    <label for="pub-area">Research area</label>
+
+                    <select id="pub-area">
+                        <option value="">All areas</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 5. DYNAMIC PUBLICATION LIST
+                 ================================================== -->
+
+            <!--
+                Displays the number of publications matching
+                the current search and filter selections.
+
+                The aria-live attribute allows screen readers
+                to announce changes to the publication count.
+            -->
+            <p class="count" id="pub-count" aria-live="polite"></p>
+
+            <!--
+                Publication entries are dynamically generated.
+
+                Publication data: assets/data.js
+                Rendering and filtering: assets/site.js
+
+                To add, remove, or update publications, edit
+                the publication data in assets/data.js.
+            -->
+            <div id="publications-list"></div>
+
+            <!-- Fallback message when JavaScript is disabled -->
+            <noscript>
+                <p>Enable JavaScript to search the list or visit Google Scholar.</p>
+            </noscript>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==================================================
+         6. WEBSITE FOOTER
+         ================================================== -->
+
+    <footer class="footer">
+        <div class="wrap">
+
+            <!-- Three-column footer layout -->
+            <div class="footer-grid">
+
+                <!-- Column 1: Professional identity and affiliation -->
+                <div>
+                    <strong>Ridwan Rashid Noel, Ph.D.</strong>
+
+                    <p>
+                        Associate Professor &amp; Department Chair<br>
+                        Computer Science · Texas Lutheran University<br>
+                        Seguin, Texas, USA
+                    </p>
+                </div>
+
+                <!-- Column 2: Internal website links -->
+                <div>
+                    <strong>Explore</strong>
+
+                    <div class="links">
+                        <a href="research.html">Research</a>
+                        <a href="publications.html">Publications</a>
+                        <a href="aimlab/index.html">AIM Lab</a>
+                        <a href="cv.html">Curriculum vitae</a>
+                    </div>
+                </div>
+
+                <!-- Column 3: Contact and professional profiles -->
+                <div>
+                    <strong>Connect</strong>
+
+                    <div class="links">
+
+                        <!-- University email address -->
+                        <a href="mailto:rnoel@tlu.edu">rnoel@tlu.edu</a>
+
+                        <!-- Google Scholar profile -->
+                        <a href="https://scholar.google.com/citations?user=ZUEBbWkAAAAJ&amp;hl=en"
+                           target="_blank"
+                           rel="noopener noreferrer">Google Scholar</a>
+
+                        <!-- University faculty profile -->
+                        <a href="https://www.tlu.edu/people/ridwan-noel/"
+                           target="_blank"
+                           rel="noopener noreferrer">TLU faculty profile</a>
+
+                        <!-- LinkedIn profile -->
+                        <a href="https://www.linkedin.com/in/ridwanrashidnoel"
+                           target="_blank"
+                           rel="noopener noreferrer">LinkedIn</a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright notice -->
+            <div class="copyright">
+                © 2026 Ridwan Rashid Noel. Personal academic website.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ==================================================
+         7. JAVASCRIPT FILES
+         ================================================== -->
+
+    <!-- Website data, including publications and research projects -->
+    <script src="assets/data.js"></script>
+
+    <!-- Website functionality, publication rendering, and filtering -->
+    <script src="assets/site.js"></script>
+
+</body>
+
+</html>

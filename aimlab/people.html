@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ==================================================
+     01. DOCUMENT HEAD AND METADATA
+     ================================================== -->
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>People | AIM Lab</title>
+
+    <meta name="description"
+          content="Faculty leadership and undergraduate research contributors associated with AIM Lab at Texas Lutheran University.">
+
+    <meta name="theme-color" content="#12363f">
+
+    <!-- Stylesheet and favicon -->
+    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+
+
+<body class="lab">
+
+    <!-- Accessibility: Skip navigation -->
+    <a class="skip" href="#main">Skip to content</a>
+
+
+    <!-- ==================================================
+         02. WEBSITE HEADER AND NAVIGATION
+         ================================================== -->
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+
+            <!-- AIM Lab branding -->
+            <a class="brand" href="index.html">
+                <span class="brand-mark">AIM</span>
+                <span>AIM Lab<small>Texas Lutheran University</small></span>
+            </a>
+
+            <!-- Mobile navigation button -->
+            <button class="menu-btn"
+                    id="menu"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav"
+                    aria-expanded="false">
+                Menu
+            </button>
+
+            <!-- Main navigation links -->
+            <nav id="nav" class="nav" aria-label="Main navigation">
+                <a href="index.html">Lab Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="people.html" aria-current="page">People</a>
+                <a href="publications.html">Publications</a>
+                <a href="contact.html">Contact</a>
+                <a href="../index.html" class="lab-link">Faculty Website</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ==================================================
+         03. MAIN PAGE CONTENT
+         ================================================== -->
+
+    <main id="main">
+
+        <!-- ==================================================
+             04. PAGE INTRODUCTION
+             ================================================== -->
+
+        <section class="page-head">
+            <div class="wrap">
+
+                <p class="eyebrow">AIM Lab</p>
+
+                <h1>People</h1>
+
+                <p>
+                    Faculty leadership and undergraduate research
+                    contributors advancing artificial intelligence,
+                    machine learning, and computing research at
+                    Texas Lutheran University.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ==================================================
+             05. FACULTY LEADERSHIP
+             ================================================== -->
+
+        <section class="section">
+            <div class="wrap">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Faculty Lead</h2>
+                    </div>
+                </div>
+
+                <!-- Faculty profile -->
+                <article class="member">
+
+                    <img src="../assets/portrait.webp"
+                         alt="Dr. Ridwan Rashid Noel"
+                         width="136"
+                         height="170">
+
+                    <div>
+
+                        <h3>Ridwan Rashid Noel, Ph.D.</h3>
+
+                        <p>
+                            Associate Professor and Chair,
+                            Department of Computer Science,
+                            Texas Lutheran University.
+                        </p>
+
+                        <p>
+                            Research interests include generative AI,
+                            applied machine learning, AI in education,
+                            responsible AI, and intelligent computing
+                            systems.
+                        </p>
+
+                        <p>
+                            Leads faculty-directed research and mentors
+                            undergraduate students through summer research,
+                            collaborative projects, and scholarly activities.
+                        </p>
+
+                        <div class="inline-links">
+                            <a href="../index.html">Academic profile</a>
+                            <a href="../research.html">Research</a>
+                            <a href="../publications.html">Publications</a>
+                            <a href="mailto:rnoel@tlu.edu">Email</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        
+        <!-- ==================================================
+             06. UNDERGRADUATE RESEARCH CONTRIBUTORS
+             ================================================== -->
+
+        <section class="section tinted">
+            <div class="wrap">
+
+                <div class="section-heading">
+                    <div>
+
+                        <h2>Undergraduate Research Contributors</h2>
+
+                        <p>
+                            Recognizing current and former TLU students
+                            who have contributed to faculty-led research,
+                            summer research projects, and scholarly
+                            publications.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!--
+                    Contributors are grouped by shared research projects.
+
+                    This section recognizes research contributions
+                    rather than representing a current membership roster.
+
+                    Project links use the reusable project.html template
+                    and the corresponding project IDs from data.js.
+                -->
+
+                <div class="course-grid">
+
+                    <!-- Retrieval-augmented generation research -->
+
+                    <article class="course">
+                        <strong>Cesar Valero and Nathan Weitman</strong>
+                        <span>
+                            <a href="project.html?id=rag-education">
+                                Retrieval-augmented generation for
+                                programming education
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- Prompt engineering research -->
+
+                    <article class="course">
+                        <strong>Owen Garcia and Mason Wallace</strong>
+                        <span>
+                            <a href="project.html?id=prompt-engineering">
+                                Prompt engineering for AI-assisted
+                                programming education
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- EEG and deep learning research -->
+
+                    <article class="course">
+                        <strong>Conner Petty</strong>
+                        <span>
+                            <a href="project.html?id=eeg-text">
+                                Brain-to-text translation from EEG data
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- Generative AI evaluation and fairness -->
+
+                    <article class="course">
+                        <strong>Lauren Shofner</strong>
+                        <span>
+                            <a href="project.html?id=code-generation">
+                                AI code generation
+                            </a>
+                            and
+                            <a href="project.html?id=image-bias">
+                                bias and fairness in AI image generation
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- AI-powered educational tools -->
+
+                    <article class="course">
+                        <strong>Alexa Martin</strong>
+                        <span>
+                            <a href="project.html?id=ai-quiz-generators">
+                                Comparative evaluation of AI-powered
+                                quiz generators
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- Natural language processing research -->
+
+                    <article class="course">
+                        <strong>Kolby Kinkade</strong>
+                        <span>
+                            <a href="project.html?id=tunesage">
+                                NLP-based music recommendation chatbot
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- Computer vision research -->
+
+                    <article class="course">
+                        <strong>James LaLonde</strong>
+                        <span>
+                            <a href="project.html?id=image-classification">
+                                AI-powered image classification and
+                                object detection
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- Human-AI interaction and chatbot evaluation -->
+
+                    <article class="course">
+                        <strong>
+                            Christopher D. Deets, William J. Follis,
+                            and Valen R. Poyner
+                        </strong>
+                        <span>
+                            <a href="project.html?id=human-ai">
+                                Human-AI interaction
+                            </a>
+                            and
+                            <a href="project.html?id=chatbot-detectors">
+                                AI chatbot and detector evaluation
+                            </a>
+                        </span>
+                    </article>
+
+
+                    <!-- Applied machine learning research -->
+
+                    <article class="course">
+                        <strong>Ty Edwards</strong>
+                        <span>
+                            <a href="project.html?id=fake-news">
+                                Fake news detection
+                            </a>
+                            and
+                            <a href="project.html?id=inflation">
+                                automated inflation forecasting
+                            </a>
+                        </span>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- ==================================================
+             07. RESEARCH PARTICIPATION AND OPPORTUNITIES
+             ================================================== -->
+
+        <section class="section">
+            <div class="wrap">
+
+                <div class="contact-panel">
+
+                    <h2>Research Opportunities</h2>
+
+                    <p>
+                        AIM Lab encourages undergraduate students interested
+                        in artificial intelligence, machine learning, and
+                        computing research to explore opportunities for
+                        faculty-led research and collaboration.
+                    </p>
+
+                    <p>
+                        Students interested in developing research skills,
+                        investigating emerging technologies, or contributing
+                        to ongoing research projects are encouraged to
+                        contact Dr. Noel.
+                    </p>
+
+                    <div class="button-row">
+                        <a class="btn" href="contact.html">
+                            Research inquiries
+                        </a>
+
+                        <a class="btn secondary" href="projects.html">
+                            Explore research projects
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================
+         08. WEBSITE FOOTER
+         ================================================== -->
+
+    <footer class="footer">
+        <div class="wrap">
+
+            <div class="footer-grid">
+
+                <!-- Column 1: Lab identity -->
+                <div>
+
+                    <strong>AIM Lab</strong>
+
+                    <p>
+                        Artificial Intelligence &amp; Machine Learning Lab<br>
+                        Department of Computer Science<br>
+                        Texas Lutheran University
+                    </p>
+
+                </div>
+
+                <!-- Column 2: Website navigation -->
+                <div>
+
+                    <strong>Explore</strong>
+
+                    <div class="links">
+                        <a href="../research.html">Research</a>
+                        <a href="../publications.html">Publications</a>
+                        <a href="../aimlab/index.html">AIM Lab</a>
+                        <a href="../cv.html">Curriculum vitae</a>
+                    </div>
+
+                </div>
+
+                <!-- Column 3: Contact and scholarly profiles -->
+                <div>
+
+                    <strong>Connect</strong>
+
+                    <div class="links">
+
+                        <a href="mailto:rnoel@tlu.edu">
+                            rnoel@tlu.edu
+                        </a>
+
+                        <a href="https://scholar.google.com/citations?user=ZUEBbWkAAAAJ&amp;hl=en"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Google Scholar
+                        </a>
+
+                        <a href="https://www.tlu.edu/people/ridwan-noel/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            TLU faculty profile
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ridwanrashidnoel"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright notice -->
+            <div class="copyright">
+                © 2026 Ridwan Rashid Noel. Personal academic website.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ==================================================
+         09. JAVASCRIPT FILES
+         ================================================== -->
+
+    <!-- Central website data: publications, projects, and courses -->
+    <script src="../assets/data.js"></script>
+
+    <!-- Shared website functionality and mobile navigation -->
+    <script src="../assets/site.js"></script>
+
+</body>
+
+</html>

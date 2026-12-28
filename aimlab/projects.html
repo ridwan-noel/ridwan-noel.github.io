@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ==================================================
+     01. DOCUMENT HEAD AND METADATA
+     ================================================== -->
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Research Projects | AIM Lab</title>
+
+    <meta name="description"
+          content="Browse selected AI, machine learning, education and computing systems research.">
+
+    <meta name="theme-color" content="#12363f">
+
+    <!-- Stylesheet and favicon -->
+    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+
+
+<body class="lab">
+
+    <!-- Accessibility: Skip navigation -->
+    <a class="skip" href="#main">Skip to content</a>
+
+
+    <!-- ==================================================
+         02. WEBSITE HEADER AND NAVIGATION
+         ================================================== -->
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+
+            <!-- AIM Lab branding -->
+            <a class="brand" href="index.html">
+                <span class="brand-mark">AIM</span>
+                <span>AIM Lab<small>Texas Lutheran University</small></span>
+            </a>
+
+            <!-- Mobile navigation button -->
+            <button class="menu-btn"
+                    id="menu"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav"
+                    aria-expanded="false">
+                Menu
+            </button>
+
+            <!-- Main navigation links -->
+            <nav id="nav" class="nav" aria-label="Main navigation">
+                <a href="index.html">Lab Home</a>
+                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="people.html">People</a>
+                <a href="publications.html">Publications</a>
+                <a href="contact.html">Contact</a>
+                <a href="../index.html" class="lab-link">Faculty Website</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ==================================================
+         03. MAIN PAGE CONTENT
+         ================================================== -->
+
+    <main id="main">
+
+        <!-- ==================================================
+             04. PAGE INTRODUCTION
+             ================================================== -->
+
+        <section class="page-head">
+            <div class="wrap">
+
+                <p class="eyebrow">AIM Lab</p>
+
+                <h1>Research projects</h1>
+
+                <p>
+                    Explore faculty-led and undergraduate research,
+                    alongside selected earlier work that informs
+                    the lab’s research directions.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ==================================================
+             05. PROJECT SEARCH AND FILTERS
+             ================================================== -->
+
+        <div class="wrap content-area">
+
+            <!-- Search and filtering toolbar -->
+            <div class="toolbar">
+
+                <!-- Project search -->
+                <div class="field">
+
+                    <label for="project-search">
+                        Search projects
+                    </label>
+
+                    <input id="project-search"
+                           type="search"
+                           placeholder="Topic, title, or contributor…">
+
+                </div>
+
+                <!-- Research area filter -->
+                <div class="select-field">
+
+                    <label for="project-area">
+                        Research area
+                    </label>
+
+                    <select id="project-area">
+                        <option value="">All areas</option>
+                    </select>
+
+                </div>
+
+                <!-- Project category filter -->
+                <div class="select-field">
+
+                    <label for="project-kind">
+                        Project category
+                    </label>
+
+                    <select id="project-kind">
+                        <option value="">All categories</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 06. DYNAMIC RESEARCH PROJECT LIST
+                 ================================================== -->
+
+            <!-- Live count of matching projects -->
+            <p id="project-count"
+               class="count"
+               aria-live="polite"></p>
+
+            <!--
+                Research project cards are generated dynamically
+                by site.js using the projects array in assets/data.js.
+
+                Search results and category filters are also
+                managed by site.js.
+
+                To add, remove, reorder, or update research projects,
+                modify the projects array in assets/data.js.
+
+                Individual project details are displayed through
+                project.html using the corresponding project ID.
+            -->
+            <div id="project-list" class="grid-cards"></div>
+
+            <!-- Fallback when JavaScript is disabled -->
+            <noscript>
+                <p>Enable JavaScript to browse projects.</p>
+            </noscript>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==================================================
+         07. WEBSITE FOOTER
+         ================================================== -->
+
+    <footer class="footer">
+        <div class="wrap">
+
+            <div class="footer-grid">
+
+                <!-- Column 1: Lab identity -->
+                <div>
+
+                    <strong>AIM Lab</strong>
+
+                    <p>
+                        Artificial Intelligence &amp; Machine Learning Lab<br>
+                        Department of Computer Science<br>
+                        Texas Lutheran University
+                    </p>
+
+                </div>
+
+                <!-- Column 2: Website navigation -->
+                <div>
+
+                    <strong>Explore</strong>
+
+                    <div class="links">
+                        <a href="../research.html">Research</a>
+                        <a href="../publications.html">Publications</a>
+                        <a href="../aimlab/index.html">AIM Lab</a>
+                        <a href="../cv.html">Curriculum vitae</a>
+                    </div>
+
+                </div>
+
+                <!-- Column 3: Contact and scholarly profiles -->
+                <div>
+
+                    <strong>Connect</strong>
+
+                    <div class="links">
+
+                        <a href="mailto:rnoel@tlu.edu">
+                            rnoel@tlu.edu
+                        </a>
+
+                        <a href="https://scholar.google.com/citations?user=ZUEBbWkAAAAJ&amp;hl=en"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Google Scholar
+                        </a>
+
+                        <a href="https://www.tlu.edu/people/ridwan-noel/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            TLU faculty profile
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ridwanrashidnoel"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright notice -->
+            <div class="copyright">
+                © 2026 Ridwan Rashid Noel. Personal academic website.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ==================================================
+         08. JAVASCRIPT FILES
+         ================================================== -->
+
+    <!-- Central website data: publications, projects, and courses -->
+    <script src="../assets/data.js"></script>
+
+    <!-- Dynamic content rendering, filtering, and navigation -->
+    <script src="../assets/site.js"></script>
+
+</body>
+
+</html>

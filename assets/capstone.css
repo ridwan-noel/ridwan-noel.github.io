@@ -1,0 +1,172 @@
+/* ==================================================
+   SENIOR SEMINAR ARCHIVE
+
+   Page-specific styles only. Shared navigation, headings,
+   controls, colors, and footer come from assets/style.css.
+   ================================================== */
+
+
+/* 01. Navigation and archive filters */
+
+.capstone-page .nav a[aria-current="location"] {
+    color: var(--navy);
+}
+
+.capstone-page .nav a[aria-current="location"]::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    height: 2px;
+    left: 0;
+    right: 0;
+    background: var(--teal);
+}
+
+.capstone-page .content-area {
+    padding-left: 36px;
+    padding-right: 36px;
+}
+
+.capstone-page .capstone-back {
+    margin: 0 0 20px;
+    font-size: 0.92rem;
+}
+
+.capstone-page .capstone-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1.5fr) auto;
+    gap: 14px;
+    align-items: end;
+    margin-bottom: 12px;
+}
+
+.capstone-page .capstone-filters .field,
+.capstone-page .capstone-filters .select-field {
+    min-width: 0;
+}
+
+.capstone-page .capstone-filters input,
+.capstone-page .capstone-filters select {
+    font: inherit;
+    font-size: 0.92rem;
+}
+
+.capstone-page .capstone-reset {
+    min-height: 45px;
+    justify-content: center;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.capstone-page .capstone-count {
+    margin: 0 0 28px;
+}
+
+
+/* 02. Semester headings and editorial project list */
+
+.capstone-page .capstone-semester + .capstone-semester {
+    margin-top: 44px;
+}
+
+.capstone-page .capstone-semester-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--navy);
+}
+
+.capstone-page .capstone-semester-title {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 1.9rem);
+}
+
+.capstone-page .capstone-semester-count {
+    font-size: 0.84rem;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.capstone-page .capstone-entry {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.capstone-page .capstone-title {
+    margin: 0 0 5px;
+    font-size: clamp(1.13rem, 2vw, 1.3rem);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.capstone-page .capstone-student {
+    margin: 0 0 3px;
+    font-size: 0.96rem;
+    font-weight: 650;
+    color: var(--ink);
+}
+
+.capstone-page .capstone-co-supervisor {
+    font-size: 0.88rem;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.capstone-page .capstone-area {
+    margin: 0 0 7px;
+    font-size: 0.83rem;
+    color: var(--blue);
+}
+
+.capstone-page .capstone-summary {
+    margin: 0;
+    max-width: 90ch;
+    font-size: 0.96rem;
+    line-height: 1.65;
+}
+
+
+/* 03. Responsive layout */
+
+@media (max-width: 960px) {
+    .capstone-page .capstone-filters {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .capstone-page .capstone-filters .field {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 780px) {
+    .capstone-page .content-area {
+        padding-left: 23px;
+        padding-right: 23px;
+    }
+
+    .capstone-page .nav a[aria-current="location"]::after {
+        display: none;
+    }
+}
+
+@media (max-width: 540px) {
+    .capstone-page .capstone-filters {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .capstone-page .capstone-reset {
+        width: 100%;
+    }
+
+    .capstone-page .capstone-semester + .capstone-semester {
+        margin-top: 34px;
+    }
+
+    .capstone-page .capstone-entry {
+        padding: 17px 0;
+    }
+}

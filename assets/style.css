@@ -1,0 +1,1506 @@
+/* ==================================================
+   01. GLOBAL DESIGN TOKENS : colors, fonts, and maximum width
+   ================================================== */
+
+:root {
+    --navy: #142a44;
+    --blue: #1e527b;
+    --ink: #182833;
+    --muted: #556674;
+    --line: #dce4ea;
+    --pale: #f1f5f7;
+    --white: #fff;
+    --teal: #137e82;
+    --max: 1180px;
+    --serif: Georgia, 'Times New Roman', serif;
+    --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ==================================================
+   02. BASE STYLES AND TYPOGRAPHY
+   ================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+h1, h2 {
+    font-family: var(--serif);
+    font-weight: 500;
+    letter-spacing: -.038em;
+    line-height: 1.09;
+    color: var(--navy);
+}
+
+h1 {
+    font-size: clamp(2.8rem, 5.8vw, 5rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 3.3vw, 3rem);
+}
+
+h3 {
+    font-size: 1.12rem;
+    line-height: 1.4;
+    color: var(--navy);
+    font-weight: 650;
+}
+
+p+p {
+    margin-top: 1rem;
+}
+
+small {
+    font-size: .86rem;
+}
+
+/* ==================================================
+   03. SHARED CONTAINER AND ACCESSIBILITY
+   ================================================== */
+
+.wrap {
+    max-width: var(--max);
+    margin: auto;
+    padding: 0 36px;
+}
+
+.skip {
+    position: fixed;
+    top: -60px;
+    left: 12px;
+    background: white;
+    padding: 10px;
+    z-index: 99;
+}
+
+.skip:focus {
+    top: 12px;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid #19a7a5;
+    outline-offset: 4px;
+}
+
+/* ==================================================
+   04. HEADER, BRANDING, AND NAVIGATION
+   ================================================== */
+
+.site-header {
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, .98);
+    z-index: 10;
+}
+
+.header-inner {
+    min-height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--navy);
+    font-weight: 700;
+    letter-spacing: -.035em;
+    font-size: 1.18rem;
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+.brand-mark {
+    height: 35px;
+    width: 35px;
+    border: 1px solid var(--navy);
+    display: grid;
+    place-items: center;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 1.1rem;
+    letter-spacing: -.08em;
+}
+
+.brand span small {
+    display: block;
+    font-size: .66rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav a {
+    font-size: .88rem;
+    font-weight: 610;
+    color: var(--muted);
+    white-space: nowrap;
+    position: relative;
+}
+
+.nav a[aria-current="page"] {
+    color: var(--navy);
+}
+
+.nav a[aria-current="page"]:after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    height: 2px;
+    left: 0;
+    right: 0;
+    background: var(--teal);
+}
+
+.nav .lab-link {
+    background: var(--navy);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+.nav .lab-link:after {
+    display: none;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 7px 12px;
+    color: var(--navy);
+}
+
+/* ==================================================
+   05. HOMEPAGE HERO AND PROFILE PORTRAIT
+   ================================================== */
+
+.eyebrow {
+    font-size: .76rem;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.hero {
+    padding: 70px 0 60px;
+    background: linear-gradient(120deg, #fff 55%, #f1f5f7 55%);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.4fr .85fr;
+    gap: 74px;
+    align-items: center;
+}
+
+.hero-copy h1 {
+    margin: 18px 0 20px;
+    max-width: 780px;
+}
+
+.role {
+    font-size: 1.12rem;
+    font-weight: 650;
+    color: var(--navy);
+    line-height: 1.5;
+}
+
+.affiliation {
+    color: var(--muted);
+    margin-bottom: 24px;
+}
+
+.lede {
+    color: var(--muted);
+    font-size: 1.07rem;
+    max-width: 710px;
+    line-height: 1.75;
+}
+
+.hero-copy .lede {
+    margin-top: 18px;
+    max-width: 620px;
+}
+
+.hero-picture {
+    margin: 0;
+    position: relative;
+    padding: 0 16px 16px 0;
+    max-width: 375px;
+    justify-self: end;
+    width: 100%;
+}
+
+.hero-picture:after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    top: 28px;
+    left: 28px;
+    border: 1px solid #7396a8;
+    z-index: 0;
+}
+
+.hero-picture img {
+    height: auto;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    position: relative;
+    z-index: 1;
+    border-radius: 2px;
+    width: 100%;
+}
+
+/* ==================================================
+   06. BUTTONS AND INLINE LINKS
+   ================================================== */
+
+.button-row, .inline-links {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 18px;
+    color: #fff;
+    background: var(--navy);
+    border-radius: 4px;
+    border: 1px solid var(--navy);
+    font-size: .91rem;
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+.btn:hover {
+    background: #244c68;
+    text-decoration: none;
+}
+
+.btn.secondary {
+    background: transparent;
+    color: var(--navy);
+    border-color: #aebec7;
+}
+
+.btn.secondary:hover {
+    background: var(--pale);
+}
+
+.inline-links {
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.inline-links a {
+    font-size: .88rem;
+    font-weight: 650;
+    border-bottom: 1px solid #b5c6cd;
+    padding-bottom: 1px;
+}
+
+/* ==================================================
+   07. PROFESSIONAL HIGHLIGHTS
+   ================================================== */
+
+.strip {
+    border-bottom: 1px solid var(--line);
+    border-top: 1px solid var(--line);
+    background: #fff;
+}
+
+.strip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: 25px;
+    padding-bottom: 25px;
+    gap: 30px;
+}
+
+.strip-cell {
+    padding-left: 22px;
+    border-left: 2px solid #afc8d0;
+}
+
+.strip-cell strong {
+    display: block;
+    color: var(--navy);
+    font-size: .98rem;
+}
+
+.strip-cell span {
+    font-size: .9rem;
+    color: var(--muted);
+}
+
+/* ==================================================
+   08. SHARED CONTENT SECTIONS
+   ================================================== */
+
+.section {
+    padding: 70px 0;
+}
+
+.section.tinted {
+    background: var(--pale);
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.section-heading p {
+    max-width: 85ch;
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+.section-heading a {
+    flex-shrink: 0;
+    font-size: .91rem;
+    font-weight: 700;
+}
+
+/* ==================================================
+   09. RESEARCH PILLARS AND TAGS
+   ================================================== */
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.pillar {
+    border-top: 3px solid #7ea4af;
+    padding-top: 21px;
+}
+
+.pillar .tag {
+    margin-bottom: 17px;
+}
+
+.pillar h3 {
+    margin: 0 0 10px;
+    font-size: 1.12rem;
+}
+
+.pillar p {
+    font-size: .94rem;
+    color: var(--muted);
+}
+
+.tag {
+    display: inline-block;
+    font-size: .73rem;
+    font-weight: 700;
+    letter-spacing: .035em;
+    line-height: 1.4;
+    color: #265b66;
+    background: #e5f0f1;
+    border-radius: 3px;
+    padding: 5px 8px;
+}
+
+/* ==================================================
+   10. PUBLICATION LISTS
+   ================================================== */
+
+.pub-row {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+    gap: 22px;
+    border-bottom: 1px solid var(--line);
+    padding: 23px 0;
+}
+
+.pub-row:first-child {
+    border-top: 1px solid var(--line);
+}
+
+.pub-year {
+    font-family: var(--serif);
+    font-size: 1.55rem;
+    color: var(--blue);
+    line-height: 1.4;
+}
+
+.pub-row h3 {
+    font-size: 1.08rem;
+    margin: 0 0 5px;
+}
+
+.meta {
+    color: var(--muted);
+    font-size: .91rem;
+    line-height: 1.55;
+}
+
+.venue {
+    font-size: .88rem;
+    color: var(--blue);
+    margin-top: 5px;
+}
+
+/* ==================================================
+   11. TWO-COLUMN LAYOUT AND ACADEMIC TIMELINE
+   ================================================== */
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.timeline {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.timeline li {
+    padding: 20px 0 20px 20px;
+    border-left: 2px solid #b3c7d0;
+    border-bottom: 1px solid var(--line);
+}
+
+.timeline li:last-child {
+    border-bottom: 0;
+}
+
+.timeline strong {
+    display: block;
+    color: var(--navy);
+}
+
+.timeline span {
+    font-size: .92rem;
+    color: var(--muted);
+}
+
+/* ==================================================
+   12. AIM LAB HOMEPAGE FEATURE
+   ================================================== */
+
+.lab-band {
+    background: var(--navy);
+    color: white;
+    padding: 52px 0;
+}
+
+.lab-band h2 {
+    color: white;
+}
+
+.lab-band .eyebrow {
+    color: #97d9d3;
+}
+
+.lab-band p {
+    color: #d4e0e5;
+    max-width: 650px;
+}
+
+.lab-band .split {
+    align-items: center;
+}
+
+.lab-band .btn {
+    background: white;
+    color: var(--navy);
+    border-color: white;
+    justify-self: end;
+}
+
+/* ==================================================
+   13. SITE FOOTER
+   ================================================== */
+
+.footer {
+    background: #12283d;
+    color: #c4d3df;
+    padding: 42px 0 23px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer strong {
+    color: white;
+}
+
+.footer p {
+    font-size: .89rem;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+.footer a {
+    color: #d7e5ed;
+    font-size: .89rem;
+    display: inline-block;
+}
+
+.footer .links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.copyright {
+    border-top: 1px solid #345063;
+    padding-top: 18px;
+    margin-top: 30px;
+    font-size: .8rem;
+    color: #9db3c4;
+}
+
+/* ==================================================
+   14. INTERIOR PAGE HEADINGS AND CONTENT
+   ================================================== */
+
+.page-head {
+    background: var(--pale);
+    padding: 62px 0 55px;
+    border-bottom: 1px solid var(--line);
+}
+
+.page-head h1 {
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+    margin: 12px 0 14px;
+}
+
+.page-head p {
+    max-width: 760px;
+    color: var(--muted);
+    font-size: 1.07rem;
+}
+
+.content-area {
+    padding: 52px 0 75px;
+}
+
+.stack {
+    display: grid;
+    gap: 30px;
+}
+
+.block {
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+}
+
+.block h2 {
+    font-size: 2rem;
+    margin-bottom: 13px;
+}
+
+.block p {
+    color: var(--muted);
+}
+
+.block > h2 + p {
+    max-width: 85ch;
+}
+
+.block h3 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+/* ==================================================
+   15. SEARCH AND FILTER CONTROLS
+   ================================================== */
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.toolbar label {
+    font-size: .84rem;
+    font-weight: 650;
+    color: var(--muted);
+    display: block;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+.toolbar .field {
+    flex: 1;
+    min-width: 200px;
+}
+
+.toolbar .select-field {
+    min-width: 170px;
+}
+
+.toolbar input, .toolbar select {
+    border: 1px solid #aebfc9;
+    border-radius: 5px;
+    padding: 10px 12px;
+    background: #fff;
+    color: var(--ink);
+    width: 100%;
+    min-height: 45px;
+}
+
+.count {
+    font-size: .87rem;
+    color: var(--muted);
+    margin-bottom: 11px;
+}
+
+/* ==================================================
+   16. RESEARCH PROJECT CARDS
+   ================================================== */
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    overflow: hidden;
+    background: white;
+    min-height: 262px;
+    transition: transform .16s, border-color .16s;
+    position: relative;
+}
+
+.project-card:before {
+    content: '';
+    height: 5px;
+    background: var(--cardaccent, #7ea4af);
+    display: block;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    border-color: #86a5b6;
+}
+
+.project-card .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 24px;
+    flex: 1;
+    gap: 13px;
+}
+
+.project-card h3 {
+    font-size: 1.18rem;
+}
+
+.project-card p {
+    font-size: .92rem;
+    color: var(--muted);
+    margin: 0;
+}
+
+.project-card a {
+    font-size: .9rem;
+    font-weight: 700;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.empty {
+    padding: 35px;
+    border: 1px dashed var(--line);
+    color: var(--muted);
+    text-align: center;
+}
+
+/* ==================================================
+   17. TEACHING INTRODUCTION, COURSE LISTS, AND MENTORSHIP
+   ================================================== */
+
+/* Teaching introduction and capstone link */
+.teaching-intro {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.teaching-intro-text {
+    min-width: 0;
+}
+
+.teaching-intro-text p {
+    margin-bottom: 0;
+}
+
+.teaching-capstone {
+    border-left: 1px solid var(--line);
+    padding: 8px 0 8px 28px;
+}
+
+.teaching-capstone h2 {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    line-height: 1.4;
+    color: var(--navy);
+    margin: 0 0 8px;
+}
+
+.teaching-capstone p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin: 0 0 12px;
+}
+
+.teaching-capstone a {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--blue);
+    text-decoration: none;
+}
+
+.teaching-capstone a:hover {
+    text-decoration: underline;
+}
+
+/* Course lists */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.course {
+    padding: 17px 20px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+}
+
+.course strong {
+    display: block;
+    color: var(--navy);
+}
+
+.course span {
+    font-size: .85rem;
+    color: var(--muted);
+}
+
+.plain-list {
+    padding-left: 21px;
+    margin: 10px 0;
+}
+
+.plain-list li {
+    margin: 9px 0;
+}
+
+/* Teaching strategies */
+.teaching-strategies {
+    margin-top: 24px;
+}
+
+.teaching-strategy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr);
+    gap: 32px;
+    align-items: start;
+    padding: 16px 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.teaching-strategy h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.teaching-strategy p {
+    margin: 0;
+    line-height: 1.75;
+}
+
+.teaching-strategy:last-child {
+    padding-bottom: 0;
+}
+
+/* Undergraduate mentorship */
+.mentorship-layout h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.mentorship-layout p {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.mentorship-layout p + h3 {
+    margin-top: 28px;
+}
+
+/* ==================================================
+   18. CURRICULUM VITAE
+   ================================================== */
+
+.cv section {
+    border-top: 1px solid var(--line);
+    padding: 28px 0;
+}
+
+.cv h2 {
+    font-size: 1.8rem;
+    margin-bottom: 14px;
+}
+
+.cv li {
+    margin-bottom: 8px;
+}
+
+/* ==================================================
+   19. AIM LAB THEME OVERRIDES
+   ================================================== */
+
+.lab {
+    --navy: #12363f;
+    --blue: #1c6268;
+    --teal: #167a78;
+    --pale: #edf5f3;
+    --line: #d9e7e4;
+}
+
+.lab .brand-mark {
+    background: #12363f;
+    color: white;
+    border: 0;
+    letter-spacing: -.07em;
+    font-family: var(--sans);
+    font-weight: 800;
+    font-size: 1rem;
+    width: 45px;
+}
+
+.lab .brand span small {
+    font-size: .67rem;
+}
+
+/* ==================================================
+   20. AIM LAB HERO AND RESEARCH DIAGRAM
+   ================================================== */
+
+.lab-hero {
+    background: #102f3a;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    padding: 86px 0 78px;
+}
+
+.lab-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 92% 50%, rgba(32, 135, 136, .34), transparent 45%), repeating-linear-gradient(90deg, transparent 0, transparent 89px, rgba(159, 221, 210, .055) 90px, transparent 91px), repeating-linear-gradient(0deg, transparent 0, transparent 89px, rgba(159, 221, 210, .055) 90px, transparent 91px);
+    pointer-events: none;
+}
+
+.lab-hero .wrap {
+    position: relative;
+    z-index: 1;
+}
+
+.lab-hero .eyebrow {
+    color: #9edbd5;
+}
+
+.lab-hero h1 {
+    color: #fff;
+    max-width: 800px;
+    font-size: clamp(2.8rem, 5.5vw, 5.1rem);
+    margin: 16px 0 23px;
+}
+
+.lab-hero p {
+    color: #d0e4e4;
+    max-width: 670px;
+    font-size: 1.13rem;
+}
+
+.lab-hero .btn {
+    background: #a6dfd3;
+    color: #143a3b;
+    border-color: #a6dfd3;
+}
+
+.lab-hero .btn.secondary {
+    background: transparent;
+    color: white;
+    border-color: #779da4;
+}
+
+.lab-title-grid {
+    display: grid;
+    grid-template-columns: 1.65fr .75fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.diagram {
+    display: grid;
+    gap: 12px;
+    position: relative;
+    max-width: 300px;
+}
+
+.diagram div {
+    position: relative;
+    border: 1px solid #5b9398;
+    border-radius: 4px;
+    padding: 15px 18px;
+    background: rgba(18, 60, 68, .85);
+    color: #e9f7f5;
+    font-size: .89rem;
+    letter-spacing: .015em;
+}
+
+.diagram div:not(:last-child):after {
+    content: '';
+    position: absolute;
+    width: 1px;
+    height: 13px;
+    background: #8bc9c3;
+    left: 50%;
+    top: 100%;
+}
+
+.diagram div span {
+    color: #9fdbd5;
+    font-size: .8rem;
+    display: block;
+}
+
+.diagram .center-node {
+    background: #a2d8ce;
+    color: #143a3b;
+    border: 1px solid #a2d8ce;
+    font-weight: 750;
+}
+
+.diagram .center-node span {
+    color: #2d6464;
+}
+
+/* ==================================================
+   21. LAB MEMBER PROFILES
+   ================================================== */
+
+.member {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    border: 1px solid var(--line);
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.member img {
+    height: auto;
+    width: 136px;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.member h3 {
+    font-size: 1.25rem;
+}
+
+.member p {
+    font-size: .92rem;
+    color: var(--muted);
+    margin-top: 7px;
+}
+
+/* ==================================================
+   22. PROJECT DETAIL PAGES
+   ================================================== */
+
+.detail {
+    max-width: 850px;
+}
+
+.detail h2 {
+    font-size: 2rem;
+    margin: 30px 0 10px;
+}
+
+.detail p {
+    color: var(--muted);
+}
+
+.detail .tag {
+    margin-bottom: 14px;
+}
+
+.detail .breadcrumb {
+    margin-bottom: 20px;
+    font-size: .9rem;
+}
+
+/* ==================================================
+   23. CONTACT PANELS, EQUAL-HEIGHT LAYOUT, AND UTILITIES
+   ================================================== */
+
+.contact-panel {
+    padding: 32px;
+    border: 1px solid var(--line);
+    background: var(--pale);
+    border-radius: 5px;
+}
+
+.contact-panel h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.contact-panel p {
+    color: var(--muted);
+}
+
+/* Equal-height contact panels */
+.contact-layout {
+    align-items: stretch;
+}
+
+.contact-layout > .contact-panel {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+}
+
+.contact-layout .button-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.footnote {
+    font-size: .85rem;
+    color: var(--muted);
+    margin-top: 14px;
+}
+
+.print-only {
+    display: none;
+}
+
+/* ==================================================
+   24. RESPONSIVE : SMALL DESKTOPS AND TABLETS (1000px)
+   ================================================== */
+
+@media (max-width: 1000px) {
+    .nav {
+        gap: 16px;
+    }
+
+    .nav a {
+        font-size: .81rem;
+    }
+
+    .hero-grid {
+        gap: 40px;
+    }
+
+    .research-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 25px;
+    }
+
+    .grid-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-inner {
+        gap: 20px;
+    }
+
+    .brand {
+        font-size: 1rem;
+    }
+
+    .lab-title-grid {
+        grid-template-columns: 1.6fr .8fr;
+        gap: 30px;
+    }
+
+}
+
+/* ==================================================
+   25. RESPONSIVE : TABLETS AND MOBILE NAVIGATION (780px)
+   ================================================== */
+
+@media (max-width: 780px) {
+    .wrap {
+        padding-left: 23px;
+        padding-right: 23px;
+    }
+
+    .header-inner {
+        min-height: 68px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 16px 23px 24px;
+        flex-direction: column;
+        align-items: stretch;
+        border-bottom: 1px solid var(--line);
+        gap: 3px;
+        box-shadow: 0 12px 15px #0001;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav a {
+        font-size: 1rem;
+        padding: 10px 5px;
+    }
+
+    .nav a[aria-current="page"]:after {
+        display: none;
+    }
+
+    .nav .lab-link {
+        padding: 10px 12px;
+        margin-top: 8px;
+    }
+
+    .hero {
+        padding: 45px 0;
+        background: linear-gradient(180deg, #fff 68%, #f1f5f7 68%);
+    }
+
+    .hero-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 32px;
+    }
+
+    .hero-picture {
+        max-width: 300px;
+        align-self: center;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(2.5rem, 10vw, 4.2rem);
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding-top: 22px;
+        padding-bottom: 22px;
+    }
+
+    .section {
+        padding: 48px 0;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .split, .lab-title-grid, .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .lab-band .btn {
+        justify-self: start;
+    }
+
+    .page-head {
+        padding: 42px 0;
+    }
+
+    .content-area {
+        padding: 37px 0 48px;
+    }
+
+    .lab-hero {
+        padding: 52px 0;
+    }
+
+    .diagram {
+        max-width: none;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px;
+    }
+
+    .diagram div {
+        font-size: .78rem;
+        padding: 12px;
+    }
+
+    .diagram div:not(:last-child):after {
+        display: none;
+    }
+
+    .footer {
+        padding: 34px 0 20px;
+    }
+
+    .toolbar .select-field {
+        flex: 1;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Teaching introduction and capstone link */
+    .teaching-intro {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .teaching-capstone {
+        border-left: none;
+        border-top: 1px solid var(--line);
+        padding: 20px 0 0;
+    }
+
+}
+
+/* ==================================================
+   26. RESPONSIVE: TEACHING STRATEGIES (700px)
+   ================================================== */
+
+@media (max-width: 700px) {
+    .teaching-strategy {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 14px 0;
+    }
+}
+
+/* ==================================================
+   27. RESPONSIVE : SMALL MOBILE SCREENS (490px)
+   ================================================== */
+
+@media (max-width: 490px) {
+    .research-grid, .grid-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-copy .inline-links {
+        gap: 11px;
+    }
+
+    .pub-row {
+        grid-template-columns: 48px 1fr;
+        gap: 12px;
+    }
+
+    .pub-year {
+        font-size: 1.22rem;
+    }
+
+    .member {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .diagram {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: 0;
+    }
+
+    .contact-panel {
+        padding: 22px;
+    }
+
+    .hero-picture {
+        max-width: 260px;
+    }
+
+    .footer-grid {
+        gap: 22px;
+    }
+
+    .btn {
+        font-size: .86rem;
+    }
+
+    .brand-mark {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+/* ==================================================
+   28. ACCESSIBILITY : REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+}
+
+/* ==================================================
+   29. PRINT STYLES
+   ================================================== */
+
+@media print {
+    .site-header, .footer, .button-row, .skip, .no-print {
+        display: none !important;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    body {
+        font-size: 11pt;
+        color: #000;
+    }
+
+    .wrap {
+        max-width: none;
+        padding: 0;
+    }
+
+    .page-head, .content-area {
+        background: white;
+        padding: 10px 0;
+    }
+
+    .cv section {
+        break-inside: avoid;
+        padding: 12px 0;
+    }
+
+    .cv h2 {
+        font-size: 16pt;
+    }
+
+    .page-head h1 {
+        font-size: 22pt;
+    }
+
+    .pub-row {
+        padding: 8px 0;
+    }
+
+    a {
+        color: #000;
+        text-decoration: none;
+    }
+
+}
