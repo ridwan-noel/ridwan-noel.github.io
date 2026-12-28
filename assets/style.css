@@ -1320,7 +1320,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     }
 
     .content-area {
-        padding: 37px 0 48px;
+        padding: 37px 23px 48px;
     }
 
     .lab-hero {
@@ -1435,6 +1435,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
         width: 32px;
         height: 32px;
     }
+
+   .toolbar .field,
+	.toolbar .select-field {
+		flex: 1 1 100%;
+		min-width: 0;
+	}
 
 }
 
